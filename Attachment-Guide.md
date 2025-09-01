@@ -7,4 +7,4 @@ You should make a cube in Blockbench, And then group it. For this example, We wi
 "ca" refers to the Attachment's connector point. "cb" refers to the connector point of the Gun itself.``
 Place the Group of the connector point of the grip in this case in a spot where it would make sense, For example. The middle of the Grip's model.
 
-(This is unfinished. - Resonance.)
+### (This is highly unfinished, Info may be inaccurate. - Resonance.)
