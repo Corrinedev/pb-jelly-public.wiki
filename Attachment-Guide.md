@@ -18,9 +18,11 @@ This will mostly talk about how you can make a pip scope attachment, The most ba
     This is used for the general aiming zoom. This is how much the camera itself zooms in. a higher value means more zoom. 
 
     `pipScopeZoom:` `Example: pipScopeZoom: 0.9,`
+
     Used for the Zooming of the PIP scope, a higher value means more zoom.
 
     `bobbingOnAim:` `Example: bobbingOnAim: 0.1,`
+
     How much the aiming moves when walking, Reducing it from 1 is recommended.
 
     `reticleOverlay:` `Example: reticleOverlay: "textures/gui/your_sample_reticle.png",`
@@ -28,5 +30,6 @@ This will mostly talk about how you can make a pip scope attachment, The most ba
     The Reticle texture used for the scope, Takes a file path, see example above to know what it should look like in the file.
 
     `scopeOverlay:` `Example: scopeOverlay: "textures/gui/your_sample_scope.png",`
+
     The texture that gets used if PIP scopes have been turned off. A static texture overlay, Similar to the scopes of Halo CE for example.
 ### (This is highly unfinished, Info may be inaccurate. - Resonance.)
